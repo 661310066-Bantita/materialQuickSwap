@@ -1,0 +1,8 @@
+{
+    "name": "MattePlastic",
+    "weight" : 1.0,
+    "baseColor": [0.2, 0.2, 0.25],
+    "roughness": 0.8,
+    "metallic": 0.0,
+    "iconPath": "C:/Users/pc/Documents/maya/2024/scripts/materialQuickSwap/icons/matteplastic_icon.png"
+}

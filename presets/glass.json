@@ -1,0 +1,13 @@
+{
+    "name": "Glass",
+    "baseColor": [
+        1.0,
+        1.0,
+        1.0
+    ],
+    "roughness": 0.05,
+    "metallic": 0.0,
+    "transmission": 1.0,
+    "ior": 1.45,
+    "iconPath": "C:/Users/pc/Documents/maya/2024/scripts/materialQuickSwap/icons/glass_icon.png"
+}

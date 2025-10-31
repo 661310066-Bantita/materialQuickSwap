@@ -1,0 +1,14 @@
+{
+    "name": "green",
+    "weight": 1.0,
+    "baseColor": [
+        0.5390683904342713,
+        0.9616040419909415,
+        0.15807192929831893
+    ],
+    "roughness": 0.2,
+    "metallic": 0.21,
+    "randomColor": true,
+    "randomRoughness": false,
+    "randomMetallic": true
+}

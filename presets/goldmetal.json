@@ -1,0 +1,8 @@
+{
+    "name": "GoldMetal",
+    "weight" : 1.0,
+    "baseColor": [1.0, 0.84, 0.0],
+    "roughness": 0.2,
+    "metallic": 1.0,
+    "iconPath": "C:/Users/pc/Documents/maya/2024/scripts/materialQuickSwap/icons/goldmetal_icon.png"
+}
